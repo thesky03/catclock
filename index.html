@@ -3,69 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cat-Themed Clock</title>
+    <title>Wrestling Seat Finder — Best ROI Seats for WWE, AEW & TNA (2026)</title>
+    <meta name="description" content="ROI-ranked seats and sleeper picks for every WWE, AEW, and TNA event through the end of 2026.">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="container">
-        <h1>🐱 Cat Clock</h1>
-        
-        <div class="cat-clock">
-            <!-- Cat Head -->
-            <div class="cat-head">
-                <!-- Left Ear -->
-                <div class="ear ear-left">
-                    <div class="ear-inner"></div>
-                </div>
-                <!-- Right Ear -->
-                <div class="ear ear-right">
-                    <div class="ear-inner"></div>
-                </div>
-                
-                <!-- Eyes -->
-                <div class="eyes">
-                    <div class="eye eye-left">
-                        <div class="pupil pupil-left"></div>
-                    </div>
-                    <div class="eye eye-right">
-                        <div class="pupil pupil-right"></div>
-                    </div>
-                </div>
-                
-                <!-- Nose -->
-                <div class="nose"></div>
-                
-                <!-- Mouth -->
-                <div class="mouth"></div>
-            </div>
-            
-            <!-- Digital Clock -->
-            <div class="digital-clock">
-                <span class="time-display" id="timeDisplay">00:00:00</span>
-            </div>
-            
-            <!-- Analog Clock -->
-            <div class="analog-clock">
-                <div class="clock-face">
-                    <div class="hand hour-hand" id="hourHand"></div>
-                    <div class="hand minute-hand" id="minuteHand"></div>
-                    <div class="hand second-hand" id="secondHand"></div>
-                    <div class="center-dot"></div>
-                    
-                    <!-- Clock Numbers -->
-                    <div class="number number-12">12</div>
-                    <div class="number number-3">3</div>
-                    <div class="number number-6">6</div>
-                    <div class="number number-9">9</div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="info">
-            <p>The cat's pupils follow the second hand! 🐾</p>
-        </div>
-    </div>
+<body data-faction="all" data-view="factions">
+    <header class="topbar">
+        <a class="brand" href="#/">
+            <span class="brand-mark">SF</span>
+            <span class="brand-text">Seat Finder</span>
+        </a>
+        <nav class="factions-nav" aria-label="Promotions">
+            <a data-nav="wwe" href="#/wwe">WWE</a>
+            <a data-nav="aew" href="#/aew">AEW</a>
+            <a data-nav="tna" href="#/tna">TNA</a>
+        </nav>
+    </header>
 
-    <script src="script.js"></script>
+    <main id="app" aria-live="polite"></main>
+
+    <footer class="footnote">
+        <span>Data snapshot: <span id="snapshot-date"></span>. Schedules, venues, and section layouts are illustrative and subject to change &mdash; verify with the ticket vendor before purchase.</span>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
